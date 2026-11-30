@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+data/
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+!.env.example
+keystores/
+*.keystore.json
+*.pem

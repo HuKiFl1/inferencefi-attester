@@ -1,0 +1,35 @@
+{
+  "name": "flop-attester-node",
+  "version": "0.1.0",
+  "description": "Reference off-chain attester/indexer node for the flop-receipt-root v0.3.2 receipt format, with the InferenceFi IF-D8 event-key jobId.",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env dist/main.js",
+    "dev": "tsx --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/main.ts",
+    "demo": "tsx --disable-warning=ExperimentalWarning scripts/demo.ts",
+    "make:replay": "tsx scripts/make-replay.ts",
+    "keystore:new": "tsx scripts/keystore-new.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "author": "HuKiFl1",
+  "license": "MIT",
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.0",
+    "tsx": "4.20.5",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
+  "private": true,
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "engines": {
+    "node": ">=22.13"
+  }
+}
